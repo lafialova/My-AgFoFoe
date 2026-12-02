@@ -1,0 +1,12 @@
+{
+  "_note": "Update every year. Offsets are approximations based on the University of Graz 2026 cycle (deadline 09/09/2026: proposal check 03/08, PDMS end of August, first submission 05/09). Confirm with msca@uni-graz.at.",
+  "call": "HORIZON-MSCA-2027-PF-01 (dates to be confirmed on the F&T Portal)",
+  "deadline": "",
+  "reference_deadline_2026": "09/09/2026",
+  "internal_milestones": [
+    {"label": "Uni Graz MSCA workshop in Graz (June)", "days_before_deadline": 84, "profile_key": "workshop participation"},
+    {"label": "Free proposal check: full B-1 + B-2 to msca@uni-graz.at and Marie.Curie@ffg.at", "days_before_deadline": 37, "profile_key": "proposal check sent"},
+    {"label": "PDMS registration at Uni Graz by supervisor (draft + budget screenshot)", "days_before_deadline": 10, "profile_key": "pdms registration"},
+    {"label": "First complete submission in the F&T Portal", "days_before_deadline": 4, "profile_key": "first complete submission"}
+  ]
+}
